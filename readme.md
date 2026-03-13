@@ -66,7 +66,18 @@ However, they may still demonstrate financial reliability through:
 
 \- bank statements
 
+## Sample Documents
 
+Example documents are included in the `sample_docs` folder to demonstrate the document extraction workflow.
+
+Files included:
+
+- sample_paystub.pdf
+- sample_rent_receipt.pdf
+- sample_utility_bill.pdf
+- sample_phone_bill.pdf
+
+Upload these in Step 1 of the Streamlit application to automatically populate borrower data fields.
 
 This prototype explores how those signals can support a safer and more inclusive first-credit decision.
 
