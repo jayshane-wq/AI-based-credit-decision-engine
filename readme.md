@@ -1,71 +1,66 @@
-\# AI Inclusive Credit Decision Engine
+## Live Demo
+
+Try the application here:
+
+App: https://ai-inclusive-credit-engine.streamlit.app
 
 
+## AI Inclusive Credit Decision Engine
 
-AI-assisted credit decisioning prototype designed to support underserved and thin-file borrowers using alternative documentation, borrower verification, and explainable underwriting logic.
+An AI-assisted credit decision prototype designed to support underserved and thin-file borrowers using alternative documentation, borrower verification, and explainable underwriting logic.
 
+This project demonstrates how financial institutions could incorporate **non-traditional financial evidence** into underwriting decisions while keeping a **human-in-the-loop review process**.
 
+---
 
-\## Overview
-
-
+## Overview
 
 Traditional credit models often rely heavily on bureau data and credit score, which can exclude borrowers with limited traditional credit history despite strong real-world payment behavior.
 
-
-
 This prototype demonstrates a more inclusive workflow using:
 
+- alternative financial documentation
+- structured borrower verification
+- explainable scoring
+- human-in-the-loop underwriting support
 
+The application is designed as **AI-assisted decision support**, not autonomous underwriting.
 
-\- alternative financial documentation
+---
 
-\- structured borrower verification
-
-\- explainable scoring
-
-\- human-in-the-loop underwriting support
-
-
-
-The application is designed as \*\*AI-assisted decision support\*\*, not autonomous underwriting.
-
-
-
-\---
-
-
-
-\## Problem Statement
-
-
+## Problem Statement
 
 Many underserved borrowers are penalized by traditional underwriting models because they may not have:
 
-
-
-\- deep bureau history
-
-\- multiple trade lines
-
-\- conventional credit profiles
-
-
+- deep bureau history
+- multiple trade lines
+- conventional credit profiles
 
 However, they may still demonstrate financial reliability through:
 
+- paystubs or gig earnings statements
+- rent receipts
+- utility bills
+- phone bills
+- bank statements
 
+This application demonstrates how those signals can be incorporated into a **transparent underwriting decision engine**.
 
-\- paystubs or gig earnings statements
+---
 
-\- rent receipts
+## Demo Workflow
 
-\- utility bills
+1. Borrower uploads financial documents
+2. AI extracts structured financial data
+3. Borrower verifies extracted information
+4. Underwriter reviews the verified profile
+5. Decision engine produces an explainable recommendation
 
-\- phone bills
+The goal is to combine **automation + human review** to improve fairness and regulatory comfort.
 
-\- bank statements
+---
 
+<<<<<<< HEAD
 ## Sample Documents
 
 Example documents are included in the `sample_docs` folder to demonstrate the document extraction workflow.
@@ -257,31 +252,159 @@ The engine currently supports outcomes such as:
 
 ai-inclusive-credit-engine/
 
+=======
+## Application Architecture
+
+```
+Streamlit Interface
+>>>>>>> f09538a (Add live Streamlit demo link)
 │
-
-├── app.py
-
-├── test\_engine.py
-
-├── requirements.txt
-
-├── README.md
-
-├── .gitignore
-
+├── Document Upload
 │
+├── Document Extraction
+│   └── extractor.py
+│
+├── Borrower Model
+│   └── models.py
+│
+├── Scoring Engine
+│   └── scoring.py
+│
+└── Decision Engine
+    └── decision_engine.py
+```
 
-└── src/
+The system produces:
 
-&#x20;   ├── \_\_init\_\_.py
+- affordability score
+- financial stability score
+- documentation confidence score
+- explainable credit recommendation
 
-&#x20;   ├── models.py
+---
 
-&#x20;   ├── scoring.py
+## Repository Structure
 
-&#x20;   ├── decision\_engine.py
+```
+AI-Inclusive-Credit-Decision-Engine
 
-&#x20;   ├── extractor.py
+app.py
+requirements.txt
+README.md
+test_engine.py
 
-&#x20;   └── sample\_cases.py
+src/
+    models.py
+    scoring.py
+    decision_engine.py
+    extractor.py
+    sample_cases.py
 
+sample_docs/
+    sample_paystub.pdf
+    sample_rent_receipt.pdf
+    sample_utility_bill.pdf
+    sample_phone_bill.pdf
+```
+
+---
+
+## Running the Application
+
+Install dependencies:
+
+```
+pip install -r requirements.txt
+```
+
+Run the Streamlit application:
+
+```
+streamlit run app.py
+```
+
+The application will open in your browser.
+
+---
+
+## Sample Documents
+
+Example documents are included in the `sample_docs` folder to demonstrate the document extraction workflow.
+
+Files included:
+
+- sample_paystub.pdf
+- sample_rent_receipt.pdf
+- sample_utility_bill.pdf
+- sample_phone_bill.pdf
+
+Upload these in **Step 1 – Upload Documents** to test the extraction logic.
+
+---
+
+## Example Decision Output
+
+The engine produces an explainable decision including:
+
+- recommended credit limit
+- final score
+- score breakdown
+- underwriting rationale
+- caution flags
+
+Example output:
+
+```
+Decision: Conditional Approval
+
+Recommended Limit: $750
+Final Score: 57.5
+
+Score Breakdown:
+Affordability: 50
+Stability: 60
+Documentation: 70
+
+Reasons:
+• Higher expense burden relative to income
+• Moderate financial stability
+• Good documentation coverage
+```
+
+---
+
+## Important Note
+
+This prototype is designed for **AI-assisted underwriting support**.
+
+It is **not intended to replace regulated underwriting processes**, but rather to demonstrate how automation can assist underwriters by:
+
+- structuring borrower documentation
+- highlighting financial patterns
+- providing explainable scoring
+
+Human review remains a critical part of the workflow.
+
+---
+
+## Future Enhancements
+
+Potential next steps include:
+
+- OCR integration (Tesseract) for scanned documents
+- ML-based income classification
+- risk modeling improvements
+- fraud detection signals
+- borrower document confidence scoring
+- API deployment for scalable underwriting services
+
+---
+
+## Author
+
+Jason Shane
+
+AI / Operations / Financial Services Leader exploring how AI-driven automation can improve financial access and operational efficiency in regulated industries.
+
+GitHub  
+https://github.com/jayshane-wq
